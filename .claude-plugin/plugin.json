@@ -1,0 +1,13 @@
+{
+  "name": "comfyui-api-client",
+  "version": "1.0.0",
+  "description": "Helps Claude write code that drives a ComfyUI server over its HTTP and WebSocket API: queue a workflow, follow progress, download images, upload inputs.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/comfyui-api-client",
+  "repository": "https://github.com/justice8096/comfyui-api-client",
+  "keywords": ["comfyui", "api", "websocket", "typescript", "image-generation"]
+}

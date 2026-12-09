@@ -1,6 +1,6 @@
 ---
 name: comfyui-api-client
-description: Queue ComfyUI workflows, poll for completion, and download results via the HTTP/WebSocket API
+description: "Queue ComfyUI workflows, poll for completion, and download results via the HTTP/WebSocket API"
 version: 0.1.0
 ---
 
